@@ -1,0 +1,296 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{04F6FC26-34D6-4D51-91DC-AFE3A3679218}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Yummy_byte</RootNamespace>
+    <AssemblyName>Yummy byte</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=9.0.0.4, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Configuration.ConfigurationManager.9.0.4\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminDashboard.Designer.cs">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AssignOrder.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AssignOrder.Designer.cs">
+      <DependentUpon>AssignOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerDashboard.Designer.cs">
+      <DependentUpon>CustomerDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deliverypartner.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Deliverypartner.Designer.cs">
+      <DependentUpon>Deliverypartner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DeliveryPartnerDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DeliveryPartnerDashboard.Designer.cs">
+      <DependentUpon>DeliveryPartnerDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.CS">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.CS">
+      <DependentUpon>Login.CS</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SignIn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SignIn.Designer.cs">
+      <DependentUpon>SignIn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StaffDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StaffDashboard.Designer.cs">
+      <DependentUpon>StaffDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TrackRunningOrders.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="TrackRunningOrders.Designer.cs">
+      <DependentUpon>TrackRunningOrders.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_AddDeliveryPartner.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_AddDeliveryPartner.Designer.cs">
+      <DependentUpon>UC_AddDeliveryPartner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_AddDish.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_AddDish.Designer.cs">
+      <DependentUpon>UC_AddDish.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_AddStaff.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_AddStaff.Designer.cs">
+      <DependentUpon>UC_AddStaff.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Cart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Cart.Designer.cs">
+      <DependentUpon>UC_Cart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_CustFeedback.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_CustFeedback.Designer.cs">
+      <DependentUpon>UC_CustFeedback.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_DeleteDish.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_DeleteDish.Designer.cs">
+      <DependentUpon>UC_DeleteDish.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_DeliveryPartners.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_DeliveryPartners.Designer.cs">
+      <DependentUpon>UC_DeliveryPartners.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Dishes.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Dishes.Designer.cs">
+      <DependentUpon>UC_Dishes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Feedback.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Feedback.Designer.cs">
+      <DependentUpon>UC_Feedback.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Orders.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Orders.Designer.cs">
+      <DependentUpon>UC_Orders.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Staff.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Staff.Designer.cs">
+      <DependentUpon>UC_Staff.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_ViewDishes.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_ViewDishes.Designer.cs">
+      <DependentUpon>UC_ViewDishes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="YummyByteDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>YummyByteDataSet.xsd</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AdminDashboard.resx">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AssignOrder.resx">
+      <DependentUpon>AssignOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerDashboard.aa.resx">
+      <DependentUpon>CustomerDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerDashboard.resx">
+      <DependentUpon>CustomerDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deliverypartner.resx">
+      <DependentUpon>Deliverypartner.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeliveryPartnerDashboard.resx">
+      <DependentUpon>DeliveryPartnerDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.CS</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="SignIn.resx">
+      <DependentUpon>SignIn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StaffDashboard.resx">
+      <DependentUpon>StaffDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TrackRunningOrders.resx">
+      <DependentUpon>TrackRunningOrders.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_AddDeliveryPartner.resx">
+      <DependentUpon>UC_AddDeliveryPartner.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_AddDish.resx">
+      <DependentUpon>UC_AddDish.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_AddStaff.resx">
+      <DependentUpon>UC_AddStaff.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Cart.resx">
+      <DependentUpon>UC_Cart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_CustFeedback.resx">
+      <DependentUpon>UC_CustFeedback.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_DeleteDish.resx">
+      <DependentUpon>UC_DeleteDish.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_DeliveryPartners.resx">
+      <DependentUpon>UC_DeliveryPartners.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Dishes.resx">
+      <DependentUpon>UC_Dishes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Feedback.resx">
+      <DependentUpon>UC_Feedback.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Orders.resx">
+      <DependentUpon>UC_Orders.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Staff.resx">
+      <DependentUpon>UC_Staff.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_ViewDishes.resx">
+      <DependentUpon>UC_ViewDishes.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="YummyByteDataSet.xsc">
+      <DependentUpon>YummyByteDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="YummyByteDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>YummyByteDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="YummyByteDataSet.xss">
+      <DependentUpon>YummyByteDataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
